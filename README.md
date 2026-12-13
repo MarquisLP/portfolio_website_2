@@ -62,6 +62,38 @@ For development, you can have 11ty automatically rebuild the static site on file
 $ npm start
 ```
 
+### Developing Using Containers and nvim
+
+To run and edit the site in a more secure manner, this repo also contains a Containerfile and compose file for two containers: one for running the eleventy server that serves the site, and one for editing the files in the repo. The latter comes with [Neovim](https://neovim.io) pre-installed, and will mount your local Neovim config so that your configs and plugins will also work inside the container.
+
+You will need either [Docker](https://docker.com) or [Podman](https://podman.io) installed on your machine.
+
+First, build both images:
+```bash
+podman build --target dev -t portfolio-dev .
+podman build --target editor -t portfolio-editor .
+```
+
+Make the `dev_commands` folder executable:
+```bash
+chmod -R +x ./dev_commands
+```
+
+Then build and run both containers in detached/daemon mode:
+```bash
+./dev_commands/start_containers.sh
+```
+
+The site will be available at https://localhost:8080.
+
+To open Bash in the editor container:
+```bash
+./dev_commands/edit_nvim.sh
+
+# Once inside, you can open the repo root in Neovim:
+nvim .
+```
+
 ### Linting and Formatting
 
 This project uses [Prettier](https://prettier.io/) to enforce consistent JavaScript formatting conventions. The Prettier configurations for this project are defined in `package.json` under the `prettier` key.

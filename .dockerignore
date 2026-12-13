@@ -1,0 +1,9 @@
+node_modules/
+_site/
+.git/
+.cache/
+.git/
+.env
+*.log
+.DS_Store
+

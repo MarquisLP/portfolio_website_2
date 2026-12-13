@@ -1,0 +1,29 @@
+services:
+  portfolio:
+    build:
+      context: .
+      target: dev
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - .:/app
+      - portfolio-node_modules:/app/node_modules
+
+  portfolio-editor:
+    build:
+      context: .
+      target: editor
+    init: true
+    stdin_open: true
+    tty: true
+    command: sleep infinity
+    volumes:
+      - .:/app
+      - portfolio-node_modules:/app/node_modules
+      - ~/.config/nvim:/root/.config/nvim:ro
+      - ~/.local/share/nvim:/root/.local/share/nvim
+      - ~/.cache/nvim:/root/.cache/nvim
+
+volumes:
+  portfolio-node_modules:
+
