@@ -61,9 +61,15 @@ permalink: '/library/'
 						</div>
 						<h1 class="story-title">{{ story.data.title }}</h1>
 						<div class="story-metadata">
+							{% if story.data.wordcount %}
+							<span class="story-word-count"
+								>{{ story.data.wordcount }} words</span
+							>
+							{% else %}
 							<span class="story-word-count"
 								>{{ story.content | wordCount }} words</span
 							>
+							{% endif %}
 							<span class="story-genres"
 								>{{ story.data.genres | capitalizeEachWord }}</span
 							>

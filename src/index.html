@@ -169,11 +169,13 @@
 						<div id="latest-story-excerpt-page">
 							{% renderTemplate "liquid,md", latestStory %} {% excerpt %} {{
 							content }} {% endexcerpt %} {% endrenderTemplate %}
+							{% unless latestStory.data.link %}
 							<p id="continue-reading-link">
 								<a href="/library/{{ latestStory.data.title | slugify }}"
 									>Continue reading</a
 								>
 							</p>
+							{% endunless %}
 						</div>
 					</div>
 					{%- endfor -%}
