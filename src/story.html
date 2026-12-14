@@ -61,7 +61,11 @@ permalink: '/library/{{ story.data.title | slugify }}/'
 					/>
 					<h1 id="story-title">{{ story.data.title }}</h1>
 					<p>by Marcelle J.J. Padilla</p>
+					{% if story.data.link %}
+					<p>published {{ story.data.date | formatDateLocale }}</p>
+					{% else %}
 					<p>written {{ story.data.date | formatDateLocale }}</p>
+					{% endif %}
 				</div>
 				<div id="story-content">{{ story.content }}</div>
 				<a
