@@ -2,7 +2,7 @@
 tags: story
 title: "Knights Into Dreams: The Chronicles of Lucy Lockhart"
 image: knights-into-dreams.jpg
-date: 2025-07-30
+date: "2025-07-30"
 genres: portal fantasy, adventure, psychological
 summary: A young woman ventures into the realm of dreams in this sprawling and psychological Progression Fantasy.
 ---

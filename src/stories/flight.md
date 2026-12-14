@@ -2,7 +2,7 @@
 tags: story
 title: Flight
 image: flight.jpg
-date: 2017-11-01
+date: "2017-11-01"
 genres: drama
 summary: A young university student makes an important visit to a certain inmate.
 ---

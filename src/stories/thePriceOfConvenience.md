@@ -2,7 +2,7 @@
 tags: story
 title: The Price of Convenience
 image: the-price-of-convenience.jpg
-date: 2021-04-17
+date: "2021-04-17"
 genres: horror, psychological
 summary: Tom, a hapless young man, accepts aid from a stranger and falls down a twisted rabbit hole.
 ---

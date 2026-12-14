@@ -2,7 +2,7 @@
 tags: story
 title: A Worthy Curse
 image: a-worthy-curse.jpg
-date: 2026-02-06
+date: "2026-02-06"
 genres: fantasy
 summary: A blacksmith, cursed to have his incompetence hidden from others, must provide the prince with an important piece of metalwork.
 ---

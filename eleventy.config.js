@@ -70,14 +70,13 @@ export default function (eleventyConfig) {
 
 	eleventyConfig.addFilter(
 		'formatDateLocale',
-		(dateObj, locale = 'en-US', options = {}) => {
-			if (!dateObj) return '';
-			const dt = DateTime.fromJSDate(dateObj);
+		(value, locale = 'en-US', options = {}) => {
+			if (!value) return '';
+			const dt = DateTime.fromISO(value, { zone: 'America/New_York' });
 			return dt.setLocale(locale).toLocaleString({
 				year: 'numeric',
 				month: 'long',
 				day: 'numeric',
-				timeZone: 'America/New_York',
 			});
 		},
 	);

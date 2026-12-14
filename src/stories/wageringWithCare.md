@@ -2,7 +2,7 @@
 tags: story
 title: Wagering With Care
 image: wagering-with-care.jpg
-date: 2026-03-17
+date: "2026-03-17"
 genres: drama, historical
 summary: A noble lady and her brother, a military general, play a game of cards against a master gambler with deep relations to both of them. Will they get him to wager that which he cannot let go?
 ---

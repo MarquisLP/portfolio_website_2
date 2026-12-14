@@ -2,7 +2,7 @@
 tags: story
 title: Equivalent Exchange
 image: equivalent-exchange.jpg
-date: 2017-07-16
+date: "2017-07-16"
 genres: horror, suspense
 summary: Two police officers interrogate their lead suspect in a string of child abductions.
 ---
